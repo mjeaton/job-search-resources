@@ -28,8 +28,11 @@ Wondering if you should stay or quit? Check out [this great video by Tim Corey](
 * [LinkedIn - Jobs](https://www.linkedin.com/jobs/)
 * [Glassdoor - Jobs](https://www.glassdoor.com/Job/index.htm)
 * [Dice - Jobs](https://www.dice.com/jobs)
-* [Hanzilla Jobs](https://jobs.hanzilla.co/categories/software-engineering/) - Daily-updated Canadian student/recent-grad tech jobs, including internships, co-ops, junior, and new-grad roles.
+* [Hanzilla Jobs](https://jobs.hanzilla.co/new-grad/) - Daily-updated Canadian student/recent-grad jobs, including internships, co-ops, junior, and new-grad roles. Covers multiple fields, including software.
 * [OkJob - 4 Day Week Jobs](https://www.okjob.io/)
+* [HeyRole](https://heyrole.ai/) - Remote job board with location and role filters, an AI job-search assistant, and links to original postings.
+* [caio.pro](https://caio.pro/) - AI leadership roles, including Head and VP of AI. Free to browse; featured placements are paid.
+* [Jobs Every Hour](https://jobseveryhour.com/) - Free search of open jobs read straight from employers' own career pages and rechecked every hour, so closed postings drop off. No sign-up.
 * [DMtheFounder](https://dmthefounder.com/) - Free board of early engineering and founding roles posted by startup founders on X and Hacker News.
 
 ### Other Sources
@@ -55,6 +58,7 @@ I find Code Katas are a great way to keep the axe sharp, and to prepare for tech
 * [Ruby Koans](https://www.rubykoans.com/) and on [GitHub](https://github.com/edgecase/ruby_koans)
 * [Python Koans](https://github.com/gregmalcolm/python_koans)
 * [Hackerrank Interview Prep](https://www.hackerrank.com/interview/preparation-kits)
+* [Nyrion](https://nyrion.ai) - AI-assisted coding interview practice
 
 ### Twitch/YouTube Streams
 
@@ -82,6 +86,7 @@ Another resource for helping keep your skills sharp are coding streams on Twitch
 * [Job Interview Advice for Junior Developers](https://thenewstack.io/job-interview-advice-for-junior-developers/)
 * [My Favorite Books for Coding Interviews](https://dev.to/javinpaul/my-favorite-books-for-coding-interviews-106j)
 * [Questions I asked as .NET interviewer](https://steven-giesel.com/blogPost/d64172d0-6b72-4d60-9935-0159c72997e4)
+* [Can an ATS read columns, tables and text boxes? One resume tested in 7 layouts](https://hiretop.com/blog/can-ats-read-columns-tables-text-boxes/)
 
 ### Videos
 
