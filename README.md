@@ -28,7 +28,7 @@ Wondering if you should stay or quit? Check out [this great video by Tim Corey](
 * [LinkedIn - Jobs](https://www.linkedin.com/jobs/)
 * [Glassdoor - Jobs](https://www.glassdoor.com/Job/index.htm)
 * [Dice - Jobs](https://www.dice.com/jobs)
-* [Hanzilla Jobs](https://jobs.hanzilla.co/categories/software-engineering/) - Daily-updated Canadian student/recent-grad tech jobs, including internships, co-ops, junior, and new-grad roles.
+* [Hanzilla Jobs](https://jobs.hanzilla.co/new-grad/) - Daily-updated Canadian student/recent-grad jobs, including internships, co-ops, junior, and new-grad roles. Covers multiple fields, including software.
 * [OkJob - 4 Day Week Jobs](https://www.okjob.io/)
 * [HeyRole](https://heyrole.ai/) - Remote job board with location and role filters, an AI job-search assistant, and links to original postings.
 * [caio.pro](https://caio.pro/) - AI leadership roles, including Head and VP of AI. Free to browse; featured placements are paid.
