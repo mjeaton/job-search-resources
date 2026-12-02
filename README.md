@@ -34,6 +34,7 @@ Wondering if you should stay or quit? Check out [this great video by Tim Corey](
 * [caio.pro](https://caio.pro/) - AI leadership roles, including Head and VP of AI. Free to browse; featured placements are paid.
 * [Jobs Every Hour](https://jobseveryhour.com/) - Free search of open jobs read straight from employers' own career pages and rechecked every hour, so closed postings drop off. No sign-up.
 * [DMtheFounder](https://dmthefounder.com/) - Free board of early engineering and founding roles posted by startup founders on X and Hacker News.
+* [AI Gig Scout](https://aigigscout.com) - Free listing site for remote AI training, data annotation and evaluation gigs.
 
 ### Other Sources
 
