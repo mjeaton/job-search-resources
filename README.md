@@ -1,6 +1,6 @@
 # Job Search and Interview Prep Resources for Developers
 
-Over the years, I've collected some good resources for job searching and interview prep. While I'm **NOT** looking right now, I have friends who are, so I wanted to share this list. If you have something to add, please submit a PR or add an Issue and I'll get it added ASAP.
+Over the years, I've collected some good resources for job searching and interview prep. While I'm **NOT** looking right now, I have friends who are, so I wanted to share this list. If you have something to add, please submit a PR or add an Issue. Check [What gets listed](#what-gets-listed) first.
 
 Wondering if you should stay or quit? Check out [this great video by Tim Corey](https://www.youtube.com/watch?v=012u-528CxM&t=1s).
 
@@ -104,3 +104,16 @@ Another resource for helping keep your skills sharp are coding streams on Twitch
 * [Talks to watch before a job interview](https://www.ted.com/playlists/352/talks_to_watch_before_a_job_interview)
 * [10 Myths about JOB Interviews that JUST Aren't TRUE](https://www.youtube.com/watch?v=DSU8CfIZx5g)
 * [How to Drastically Improve Your RESUME with 3 SMALL Changes](https://www.youtube.com/watch?v=rvKNhhhzkP8A)
+
+## What gets listed
+
+I'm happy to take suggestions, but I try to keep this list short and useful for developers. Before you open a PR, please check that your link meets these:
+
+* **It's for developers.** Developer jobs, coding practice, and resume or interview help aimed at software roles. General career tools, non-tech roles, and gig or AI-training work are out of scope.
+* **It's free, or has a free tier that's actually useful.** A trial that's mostly a paywall doesn't count.
+* **It's useful on its own.** Practice tools and posts should help without needing to sign up for something else. I'll pass on tools that mainly lead into a hiring platform, a paid course, or a talent pool.
+* **No referral or affiliate links.** That goes for the link itself and the site's outbound links.
+* **Tell me if you're involved.** If you built it, work there, or run it, say so in the PR. Disclosure won't get a link rejected, but leaving it out might.
+* **One resource per PR, in the right section, with a short plain description.** No marketing copy, please.
+
+These are judgment calls, and I'll sometimes say no to things that meet every point. If I do, I'll try to tell you why.
