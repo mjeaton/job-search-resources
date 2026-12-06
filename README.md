@@ -57,6 +57,7 @@ I find Code Katas are a great way to keep the axe sharp, and to prepare for tech
 * [Python Koans](https://github.com/gregmalcolm/python_koans)
 * [Hackerrank Interview Prep](https://www.hackerrank.com/interview/preparation-kits)
 * [Nyrion](https://nyrion.ai) - AI-assisted coding interview practice
+* [DiffDojo](https://diffdojo.com) - Code review practice on realistic pull requests with planted bugs
 
 ### Twitch/YouTube Streams
 
