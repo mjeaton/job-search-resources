@@ -19,7 +19,7 @@ Wondering if you should stay or quit? Check out [this great video by Tim Corey](
 
 ### Companies
 
-* [Careers at Microsoft](https://careers.microsoft.com/us/en)
+* [Careers at Microsoft](https://careers.microsoft.com/v2/global/en/home.html)
 
 ### Job Boards
 
@@ -29,15 +29,13 @@ Wondering if you should stay or quit? Check out [this great video by Tim Corey](
 * [Glassdoor - Jobs](https://www.glassdoor.com/Job/index.htm)
 * [Dice - Jobs](https://www.dice.com/jobs)
 * [Hanzilla Jobs](https://jobs.hanzilla.co/new-grad/) - Daily-updated Canadian student/recent-grad jobs, including internships, co-ops, junior, and new-grad roles. Covers multiple fields, including software.
-* [OkJob - 4 Day Week Jobs](https://www.okjob.io/)
-* [HeyRole](https://heyrole.ai/) - Remote job board with location and role filters, an AI job-search assistant, and links to original postings.
 * [caio.pro](https://caio.pro/) - AI leadership roles, including Head and VP of AI. Free to browse; featured placements are paid.
 * [Jobs Every Hour](https://jobseveryhour.com/) - Free search of open jobs read straight from employers' own career pages and rechecked every hour, so closed postings drop off. No sign-up.
 * [DMtheFounder](https://dmthefounder.com/) - Free board of early engineering and founding roles posted by startup founders on X and Hacker News.
 
 ### Other Sources
 
-* [#TechIsHiring](https://twitter.com/TechIsHiring)
+* [#TechIsHiring](https://x.com/TechIsHiring)
 * [FoundRole](https://www.foundrole.com)
 
 ## Keeping Your Skills Sharp
@@ -77,12 +75,11 @@ Another resource for helping keep your skills sharp are coding streams on Twitch
 ### Posts
 
 * [How to have a better interview ](https://samestuffdifferentday.net/2022/01/26/interviewing-tips/)
-* [Guides and Cheat Sheets from Taylor Desseyn](https://resources.vaco.com/taylor-desseyn-free-guides)
 * [Why you shouldn’t put your street address on your resume](https://www.globalnerdy.com/2022/10/03/why-you-shouldnt-put-your-street-address-on-your-resume/)
 * [Avoid These 10 Blunders In Your Next Coding Interview](https://dev.to/codewithvoid/avoid-these-10-blunders-in-your-next-coding-interview-1f7i)
 * [30 Interview Questions for a Database Administrator and Developer ](https://www.sqltact.com/2023/02/30-interview-questions-for-database.html)
-* [How to create an outstanding resume - Part 1](https://techcommunity.microsoft.com/t5/educator-developer-blog/how-to-create-an-outstanding-resume-part-1/ba-p/3746252)
-* [How to create an outstanding resume - Part 2](https://techcommunity.microsoft.com/t5/educator-developer-blog/how-to-create-an-outstanding-resume-part-2/ba-p/3753829)
+* [How to create an outstanding resume - Part 1](https://techcommunity.microsoft.com/blog/educatordeveloperblog/how-to-create-an-outstanding-resume---part-1/3746252)
+* [How to create an outstanding resume - Part 2](https://techcommunity.microsoft.com/blog/educatordeveloperblog/how-to-create-an-outstanding-resume---part-2/3753829)
 * [Job Interview Advice for Junior Developers](https://thenewstack.io/job-interview-advice-for-junior-developers/)
 * [My Favorite Books for Coding Interviews](https://dev.to/javinpaul/my-favorite-books-for-coding-interviews-106j)
 * [Questions I asked as .NET interviewer](https://steven-giesel.com/blogPost/d64172d0-6b72-4d60-9935-0159c72997e4)
@@ -105,7 +102,7 @@ Another resource for helping keep your skills sharp are coding streams on Twitch
 * [7 Common Reasons WHY You'll Fail Your Job Interview](https://www.youtube.com/watch?v=cRki3dfkrYU)
 * [Talks to watch before a job interview](https://www.ted.com/playlists/352/talks_to_watch_before_a_job_interview)
 * [10 Myths about JOB Interviews that JUST Aren't TRUE](https://www.youtube.com/watch?v=DSU8CfIZx5g)
-* [How to Drastically Improve Your RESUME with 3 SMALL Changes](https://www.youtube.com/watch?v=rvKNhhhzkP8A)
+* [How to Drastically Improve Your RESUME with 3 SMALL Changes](https://www.youtube.com/watch?v=rvKNhhhzkP8)
 
 ## What gets listed
 
