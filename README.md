@@ -88,6 +88,7 @@ Another resource for helping keep your skills sharp are coding streams on Twitch
 * [Questions I asked as .NET interviewer](https://steven-giesel.com/blogPost/d64172d0-6b72-4d60-9935-0159c72997e4)
 * [Can an ATS read columns, tables and text boxes? One resume tested in 7 layouts](https://hiretop.com/blog/can-ats-read-columns-tables-text-boxes/)
 * [CV HACKS: A free résumé guide with ATS tips, before-and-after examples and templates](https://www.cvhacks.com/)
+* [Engineering Story Bank](https://github.com/ohsusannamarie/technical-interview-prep-toolkit/blob/master/engineering-story-bank.md) - Templates for explaining a debugging investigation, a design trade-off, or your part in a team project.
 
 ### Videos
 
