@@ -114,6 +114,7 @@ I'm happy to take suggestions, but I try to keep this list short and useful for 
 * **It's free, or has a free tier that's actually useful.** A trial that's mostly a paywall doesn't count.
 * **It's useful on its own.** Practice tools and posts should help without needing to sign up for something else. I'll pass on tools that mainly lead into a hiring platform, a paid course, or a talent pool.
 * **No referral or affiliate links.** That goes for the link itself and the site's outbound links.
+* **Nothing that helps people misrepresent themselves in interviews.** That includes tools that feed you hidden answers during a live interview or invent experience for your resume.
 * **Tell me if you're involved.** If you built it, work there, or run it, say so in the PR. Disclosure won't get a link rejected, but leaving it out might.
 * **One resource per PR, in the right section, with a short plain description.** No marketing copy, please.
 
