@@ -59,6 +59,7 @@ I find Code Katas are a great way to keep the axe sharp, and to prepare for tech
 * [Hackerrank Interview Prep](https://www.hackerrank.com/interview/preparation-kits)
 * [Nyrion](https://nyrion.ai) - AI-assisted coding interview practice
 * [DiffDojo](https://diffdojo.com) - Code review practice on realistic pull requests with planted bugs
+* [JavaScript predict-the-output practice](https://hiredin60.com/lessons/120/#javascript-interview-practice) - Five short interview questions on equality, closures, arrow functions, shallow copies, and the event loop, with worked answers.
 
 ### Twitch/YouTube Streams
 
