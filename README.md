@@ -34,6 +34,7 @@ Wondering if you should stay or quit? Check out [this great video by Tim Corey](
 * [Jobs Every Hour](https://jobseveryhour.com/) - Free search of open jobs read straight from employers' own career pages and rechecked every hour, so closed postings drop off. No sign-up.
 * [DMtheFounder](https://dmthefounder.com/) - Free board of early engineering and founding roles posted by startup founders on X and Hacker News.
 * [Second Summit - Software Engineering Jobs](https://secondsummit.ai/jobs/software-engineering/) - Browse U.S. engineering roles by city or remote status and see the pay ranges employers publish.
+* [Sottava](https://sottava.com/jobs) - Developer jobs read hourly from employers' own hiring systems, mostly in Europe, with lists by technology, country, remote and visa sponsorship. Each posting shows how long it has been open. Browsing is free without an account; applying goes to the employer's site and needs a free account with a CV.
 
 ### Other Sources
 
