@@ -39,6 +39,7 @@ Wondering if you should stay or quit? Check out [this great video by Tim Corey](
 
 * [#TechIsHiring](https://x.com/TechIsHiring)
 * [FoundRole](https://www.foundrole.com)
+* [DearHiringManager.io](https://dearhiringmanager.io) - Find the hiring manager behind a job posting, with their name, verified email and LinkedIn. Free tier available.
 
 ## Keeping Your Skills Sharp
 
