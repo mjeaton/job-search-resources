@@ -117,6 +117,7 @@ I'm happy to take suggestions, but I try to keep this list short and useful for 
 * **It's for developers.** Developer jobs, coding practice, and resume or interview help aimed at software roles. General career tools, non-tech roles, and gig or AI-training work are out of scope.
 * **It's free, or has a free tier that's actually useful.** A trial that's mostly a paywall doesn't count.
 * **It's useful on its own.** Practice tools and posts should help without needing to sign up for something else. I'll pass on tools that mainly lead into a hiring platform, a paid course, or a talent pool.
+* **A new job board should cover something the list doesn't already.** That could be a region, a kind of role, or something other boards leave out, like published pay ranges or language requirements. Another general board pulling from the same places is likely to be a no.
 * **No referral or affiliate links.** That goes for the link itself and the site's outbound links.
 * **Nothing that helps people misrepresent themselves in interviews.** That includes tools that feed you hidden answers during a live interview or invent experience for your resume.
 * **Tell me if you're involved.** If you built it, work there, or run it, say so in the PR. Disclosure won't get a link rejected, but leaving it out might.
