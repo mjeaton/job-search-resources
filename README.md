@@ -20,6 +20,7 @@ Wondering if you should stay or quit? Check out [this great video by Tim Corey](
 ### Companies
 
 * [Careers at Microsoft](https://careers.microsoft.com/v2/global/en/home.html)
+* [Otto Sensei - Visa sponsors](https://www.ottosensei.com/visa-sponsors) - Companies in the US and UK that sponsor work visas and are hiring now, with the number of open jobs beside each one. Free to read without an account.
 
 ### Job Boards
 
