@@ -36,6 +36,7 @@ Wondering if you should stay or quit? Check out [this great video by Tim Corey](
 * [Second Summit - Software Engineering Jobs](https://secondsummit.ai/jobs/software-engineering/) - Browse U.S. engineering roles by city or remote status and see the pay ranges employers publish.
 * [Sottava](https://sottava.com/jobs) - Developer jobs read hourly from employers' own hiring systems, mostly in Europe, with lists by technology, country, remote and visa sponsorship. Each posting shows how long it has been open, with a link to the original posting. Free to browse without an account.
 * [Job Assist](https://job-assist.me/jobs/germany/software-engineer) - English-speaking software jobs you can do from Germany. Each one shows what its ad says about German and links to the employer's ad. Free to browse without an account.
+* [BeeRoles](https://beeroles.com/) - Jobs read daily from the career pages of about 140 tech companies, including remote roles. Each job links to the employer's own application page. Free to browse without an account.
 
 ### Other Sources
 
