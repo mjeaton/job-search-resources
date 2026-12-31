@@ -37,6 +37,7 @@ Wondering if you should stay or quit? Check out [this great video by Tim Corey](
 * [Sottava](https://sottava.com/jobs) - Developer jobs read hourly from employers' own hiring systems, mostly in Europe, with lists by technology, country, remote and visa sponsorship. Each posting shows how long it has been open, with a link to the original posting. Free to browse without an account.
 * [Job Assist](https://job-assist.me/jobs/germany/software-engineer) - English-speaking software jobs you can do from Germany. Each one shows what its ad says about German and links to the employer's ad. Free to browse without an account.
 * [BeeRoles](https://beeroles.com/) - Jobs read daily from the career pages of about 140 tech companies, including remote roles. Each job links to the employer's own application page. Free to browse without an account.
+* [FortHire Cybersecurity Jobs](https://github.com/forthire/cybersecurity-jobs?utm_source=job-search-resources&utm_medium=directory&utm_campaign=directories-20261230) - Free list of US cybersecurity openings with posted pay, updated daily.
 
 ### Other Sources
 
