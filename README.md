@@ -39,6 +39,7 @@ Wondering if you should stay or quit? Check out [this great video by Tim Corey](
 * [BeeRoles](https://beeroles.com/) - Jobs read daily from the career pages of about 140 tech companies, including remote roles. Each job links to the employer's own application page. Free to browse without an account.
 * [Remoet](https://www.remoet.dev/) - Tech jobs you can browse by the stack a company hires for, read from its own careers page and rechecked daily. Star a company to get its new roles. Free to browse without an account.
 * [FreshRemoteRoles - Engineering](https://freshremoteroles.com/remote-engineering-jobs) - Fully remote developer jobs from companies' own career pages, with filters for the countries you can work from, salary and visa sponsorship. Free to browse.
+* [AgentJobs](https://agent-jobs.pages.dev/jobs/evals/) – Free AI-agent engineering job board with specialty pages for evals, MCP and RAG and direct employer application links.
 
 ### Other Sources
 
